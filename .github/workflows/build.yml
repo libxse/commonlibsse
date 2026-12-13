@@ -9,7 +9,6 @@ on:
       - "lib/**"
       - "src/**"
       - "xmake.lua"
-      - "xmake-rules.lua"
   pull_request:
     branches: [ main ]
   workflow_dispatch:
