@@ -21,9 +21,9 @@ namespace RE
 		virtual void                    GetStatesAddRef(GFxState** a_stateList, const GFxState::StateType* a_stateTypes, std::uint32_t a_count) const;  // 04 - GetStatesAddRef fills in a set of states with one call. Initial array a_stateList must contain null pointers
 
 		template <class T>
-		T* GetStateAddRef(GFxState::StateType a_state) const
+		T* GetStateAddRef() const
 		{
-			return static_cast<T*>(GetStateAddRef(a_state));
+			return static_cast<T*>(GetStateAddRef(T::GFX_STATE_TYPE));
 		}
 
 		[[nodiscard]] GPtr<GFxState> GetState(GFxState::StateType a_stateType) const;

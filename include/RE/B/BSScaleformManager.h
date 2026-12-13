@@ -1,16 +1,16 @@
 #pragma once
 
+#include "RE/B/BSScaleformTranslator.h"
 #include "RE/B/BSString.h"
 #include "RE/B/BSTSingleton.h"
+#include "RE/G/GFxLoader.h"
 #include "RE/G/GFxMovieView.h"
 #include "RE/G/GPtr.h"
 
 namespace RE
 {
 	class BSScaleformImageLoader;
-	class BSScaleformTranslator;
 	class GFxDrawTextManager;
-	class GFxLoader;
 	class GFxMovieDef;
 	class GFxRenderConfig;
 	class IMenu;
@@ -30,6 +30,11 @@ namespace RE
 
 		static BSScaleformManager* GetSingleton();
 		static bool                FileExists(const char* a_fileName);
+
+		BSScaleformTranslator* GetTranslator() const
+		{
+			return loader->GetStateAddRef<BSScaleformTranslator>();
+		}
 
 		bool IsValidName(const char* a_name);
 

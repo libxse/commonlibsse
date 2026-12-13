@@ -12,6 +12,7 @@ namespace RE
 	public:
 		inline static constexpr auto RTTI = RTTI_GFxTranslator;
 		inline static constexpr auto VTABLE = VTABLE_GFxTranslator;
+		inline static constexpr auto GFX_STATE_TYPE{ StateType::kTranslator };
 
 		using WordWrappingType = GFxWWHelper::WordWrappingType;
 

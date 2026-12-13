@@ -7,6 +7,8 @@ namespace RE
 	class GFxActionControl : public GFxState
 	{
 	public:
+		inline static constexpr auto GFX_STATE_TYPE{ StateType::kActionControl };
+
 		enum class ActionControlFlags
 		{
 			kNone = 0,

@@ -14,7 +14,6 @@ namespace RE
 
 		struct BufferInfo
 		{
-		public:
 			// members
 			void*         buffer;           // 00
 			std::uint32_t totalSize;        // 08

@@ -12,7 +12,8 @@ namespace RE
 		class Location;
 	}
 
-	class BSResourceNiBinaryStream : public NiBinaryStream
+	class BSResourceNiBinaryStream :
+		public NiBinaryStream
 	{
 	public:
 		inline static constexpr auto RTTI = RTTI_BSResourceNiBinaryStream;

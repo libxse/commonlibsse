@@ -11,5 +11,4 @@
 #include "SKSE/RegistrationMapUnique.h"
 #include "SKSE/RegistrationSet.h"
 #include "SKSE/RegistrationSetUnique.h"
-#include "SKSE/Translation.h"
 #include "SKSE/Version.h"

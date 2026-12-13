@@ -250,3 +250,23 @@ namespace RE
 		}
 	};
 }
+
+template <>
+struct std::formatter<RE::BSFixedString, char> : formatter<std::string, char>
+{
+	template <class FormatContext>
+	constexpr auto format(const RE::BSFixedString& a_version, FormatContext& a_ctx) const
+	{
+		return formatter<std::string, char>::format(a_version.c_str(), a_ctx);
+	}
+};
+
+template <>
+struct std::formatter<RE::BSFixedStringW, wchar_t> : formatter<std::wstring, wchar_t>
+{
+	template <class FormatContext>
+	constexpr auto format(const RE::BSFixedStringW& a_version, FormatContext& a_ctx) const
+	{
+		return formatter<std::wstring, wchar_t>::format(a_version.c_str(), a_ctx);
+	}
+};
